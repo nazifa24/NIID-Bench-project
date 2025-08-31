@@ -1,0 +1,11 @@
+# Python files 
+__pycache__/ 
+*.pyc 
+ 
+# Data files 
+data/ 
+*.mat 
+*.tar.gz 
+*.zip 
+*.ubyte 
+results/ 
